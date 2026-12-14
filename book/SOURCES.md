@@ -2,7 +2,7 @@
 
 本项目整合已有中文资料，通过 Git Sync 导入 GitBook，使用 GitBook 官方默认主题阅读。
 
-- [sunnymaria](https://github.com/SunnyMaria/csapp-zh-markdown)：固定版本 [`7fe0d4f79d65`](https://github.com/SunnyMaria/csapp-zh-markdown/tree/7fe0d4f79d65ba63cc3c8723c24d2d2e99b84c66)
+- [sunnymaria](https://github.com/SunnyMaria/csapp-zh-markdown)：固定版本 [`b5422488fcc9`](https://github.com/SunnyMaria/csapp-zh-markdown/tree/b5422488fcc91319b4221c4093c02f0eaf7ff965)
 - [hansimov](https://github.com/Hansimov/csapp)：固定版本 [`49ec5b8fb885`](https://github.com/Hansimov/csapp/tree/49ec5b8fb885d1e273c84d22cad6196e9731239f)
 
 SunnyMaria 提供第 1—12 章、前言、附录 A、参考文献、原书练习题答案和八个实验资料；其 OCR 基础来自 Hansimov。Hansimov 另提供此站收录的实验 FAQ、Data/Bomb Lab 补充说明、Performance Lab 和示例代码包。

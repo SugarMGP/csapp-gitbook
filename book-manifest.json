@@ -3,7 +3,7 @@
     "sunnymaria": {
       "url": "https://github.com/SunnyMaria/csapp-zh-markdown.git",
       "branch": "main",
-      "commit": "7fe0d4f79d65ba63cc3c8723c24d2d2e99b84c66"
+      "commit": "b5422488fcc91319b4221c4093c02f0eaf7ff965"
     },
     "hansimov": {
       "url": "https://github.com/Hansimov/csapp.git",
@@ -1514,8 +1514,8 @@
       "upstream": "sunnymaria",
       "source": "第03章-程序的机器级表示/3.5/3.5.5-special-arithmetic-operations.md",
       "target": "第03章-程序的机器级表示/3.5/3.5.5-special-arithmetic-operations.md",
-      "sha256": "6267ecb2710451fa73947c55eba374e8f2662b0b29544a9d2afc1054efd0121a",
-      "output_sha256": "881526e498daa007ca89431319aac6436c6bf677873c7629fbbf845280bc0390"
+      "sha256": "35e747b4919a84744ba6a7b1b09773c6876a4878559c53e4b873c9aba7edc79a",
+      "output_sha256": "e31721d151a660c793be78a9d38872f23f15fb83461102f0c945b65f96f74ed9"
     },
     {
       "upstream": "sunnymaria",
